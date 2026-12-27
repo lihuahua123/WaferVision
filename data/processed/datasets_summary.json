@@ -1,0 +1,126 @@
+{
+  "wm811k": {
+    "dataset": "WM-811K",
+    "source": "WM-811K Semiconductor Wafer Map Dataset (via Infineon/StreamGen labeled parquet mirror)",
+    "dataSourceType": "real",
+    "totalSourceWafers": 40788,
+    "curatedWaferCount": 180,
+    "classDistribution": [
+      {
+        "failureType": "Center",
+        "failureTypeZh": "中心型",
+        "color": "#ef4444",
+        "sourceCount": 4902,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Donut",
+        "failureTypeZh": "圆环型",
+        "color": "#f97316",
+        "sourceCount": 593,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Edge-Loc",
+        "failureTypeZh": "边缘局部型",
+        "color": "#eab308",
+        "sourceCount": 7111,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Edge-Ring",
+        "failureTypeZh": "边缘环型",
+        "color": "#a855f7",
+        "sourceCount": 10632,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Loc",
+        "failureTypeZh": "局部型",
+        "color": "#ec4899",
+        "sourceCount": 4679,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Random",
+        "failureTypeZh": "随机型",
+        "color": "#06b6d4",
+        "sourceCount": 1063,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Scratch",
+        "failureTypeZh": "划痕型",
+        "color": "#f43f5e",
+        "sourceCount": 1578,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "Near-full",
+        "failureTypeZh": "大面积失效型",
+        "color": "#dc2626",
+        "sourceCount": 230,
+        "curatedCount": 20
+      },
+      {
+        "failureType": "none",
+        "failureTypeZh": "无明显失效模式",
+        "color": "#10b981",
+        "sourceCount": 10000,
+        "curatedCount": 20
+      }
+    ]
+  },
+  "carinthia": {
+    "dataset": "Carinthia",
+    "doi": "10.5281/zenodo.10696644",
+    "source": "Carinthia Semiconductor SEM Defect Dataset (KAI / Infineon / Univ. of Sarajevo)",
+    "dataSourceType": "real",
+    "note": "Independent real SEM defect dataset on a single unstructured production layer. Not mapped to WM-811K dies.",
+    "totalSourceImages": 4591,
+    "curatedImageCount": 76,
+    "classes": [
+      {
+        "className": "Class_1",
+        "classIndex": 0,
+        "sourceCount": 55,
+        "curatedCount": 16
+      },
+      {
+        "className": "Class_2",
+        "classIndex": 1,
+        "sourceCount": 8,
+        "curatedCount": 8
+      },
+      {
+        "className": "Class_3",
+        "classIndex": 2,
+        "sourceCount": 4008,
+        "curatedCount": 16
+      },
+      {
+        "className": "Class_4",
+        "classIndex": 3,
+        "sourceCount": 289,
+        "curatedCount": 16
+      },
+      {
+        "className": "Class_5",
+        "classIndex": 4,
+        "sourceCount": 4,
+        "curatedCount": 4
+      },
+      {
+        "className": "Class_6",
+        "classIndex": 5,
+        "sourceCount": 227,
+        "curatedCount": 16
+      }
+    ]
+  },
+  "secom": {
+    "totalRecords": 1567,
+    "passCount": 1463,
+    "failCount": 104
+  }
+}

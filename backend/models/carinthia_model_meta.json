@@ -1,0 +1,29 @@
+{
+  "modelName": "CarinthiaDefectNet-CNN",
+  "framework": "PyTorch -> ONNX Runtime",
+  "onnxFile": "carinthia_defect_cnn.onnx",
+  "inputSize": [
+    1,
+    64,
+    64
+  ],
+  "numClasses": 6,
+  "classes": [
+    "Class_1",
+    "Class_2",
+    "Class_3",
+    "Class_4",
+    "Class_5",
+    "Class_6"
+  ],
+  "parameterCount": 172182,
+  "epochs": 8,
+  "trainSamples": 1042,
+  "valSamples": 241,
+  "valAccuracy": 0.971,
+  "valMacroF1": 0.9615,
+  "trainDurationSec": 64.96,
+  "onnxParityMaxDiff": 8e-06,
+  "singleImageLatencyMs": 1.075,
+  "dataset": "Carinthia SEM (Zenodo 10.5281/zenodo.10696644)"
+}

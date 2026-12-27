@@ -1,0 +1,47 @@
+{
+  "dataset": "Carinthia",
+  "doi": "10.5281/zenodo.10696644",
+  "source": "Carinthia Semiconductor SEM Defect Dataset (KAI / Infineon / Univ. of Sarajevo)",
+  "dataSourceType": "real",
+  "note": "Independent real SEM defect dataset on a single unstructured production layer. Not mapped to WM-811K dies.",
+  "totalSourceImages": 4591,
+  "curatedImageCount": 76,
+  "classes": [
+    {
+      "className": "Class_1",
+      "classIndex": 0,
+      "sourceCount": 55,
+      "curatedCount": 16
+    },
+    {
+      "className": "Class_2",
+      "classIndex": 1,
+      "sourceCount": 8,
+      "curatedCount": 8
+    },
+    {
+      "className": "Class_3",
+      "classIndex": 2,
+      "sourceCount": 4008,
+      "curatedCount": 16
+    },
+    {
+      "className": "Class_4",
+      "classIndex": 3,
+      "sourceCount": 289,
+      "curatedCount": 16
+    },
+    {
+      "className": "Class_5",
+      "classIndex": 4,
+      "sourceCount": 4,
+      "curatedCount": 4
+    },
+    {
+      "className": "Class_6",
+      "classIndex": 5,
+      "sourceCount": 227,
+      "curatedCount": 16
+    }
+  ]
+}
